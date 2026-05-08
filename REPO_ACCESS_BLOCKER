@@ -1,0 +1,19 @@
+# REPO ACCESS BLOCKER / PREREQ
+
+This environment does not currently have an accessible repository mounted at the expected root.
+
+## Blocker
+- Unable to perform repository analysis (cannot confirm Playwright usage, fixtures, assertion style, or existing patterns).
+- Attempted to read `REPO_ACCESS_BLOCKER` but repository root appears empty/unmounted.
+
+## Required action
+1. Provide/mount a valid accessible repository path in this environment.
+2. Re-run repository analysis to confirm:
+   - Playwright test framework usage (e.g., `@playwright/test`)
+   - Any shared fixtures/base test (e.g., `test-base/test-base.ts`)
+   - Assertion style (`expect(...)` patterns)
+   - Existing page object / navigation ownership patterns
+
+## Notes
+- This step is analysis-only and preserves all existing files.
+- No code generation performed.
